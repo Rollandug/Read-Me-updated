@@ -126,7 +126,7 @@ I build across the stack — from polished frontends to robust backends — and 
 
 <div align="center">
 
-<a href="https://github.com/">Rollandug
+<a href="https://github.com/Rollandug/Read-Me-updated/tree/main/Read%20Me%20main">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
