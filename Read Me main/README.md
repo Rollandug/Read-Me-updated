@@ -1,7 +1,7 @@
 <div align="center">
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Rolland%20Siele&fontSize=50&fontColor=ffffff&color=gradient"
+    src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Rolland%20Nuwagaba&fontSize=50&fontColor=ffffff&color=gradient"
     alt="Nuwagaba Rolland"
     width="95%"
   />
