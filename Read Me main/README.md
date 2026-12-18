@@ -141,10 +141,7 @@ I build across the stack — from polished frontends to robust backends — and 
 <a href="https://www.facebook.com/profile.php?id=61565888367260">
   <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
 </a>
-&nbsp;&nbsp;
-<a href="https://manusiele.github.io/">
-  <img src="https://nuwagabarolland.com/" alt="Portfolio" />
-</a>
+
 
 </div>
 
